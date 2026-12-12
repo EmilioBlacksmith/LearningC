@@ -15,6 +15,9 @@ Inside each chapter, excercise or exploration with this book I might or might no
 ## Why C?
 I want a language simple, but as powerful and closer to the machine, allowing me to not just needing to learn a big language, and instead learn the fundamentals.
 
+## Apendix
+There's a new folder named "/brocode", it's okay, I'm just following sometimes tutorial hell, but in this case I'm just testing the waters by following along Bro Code's full course on C programming.
+
 ---
 
 > Jesus is Lord. ☦︎
